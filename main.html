@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Under Construction | Coming Soon</title>
+  <style>
+    :root {
+      --gold: #f59e0b;
+      --gold-hover: #d97706;
+      --bg-dark: #0f172a;
+      --card-bg: #1e293b;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 1.5rem;
+      text-align: center;
+      background-image: 
+        radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+    }
+
+    .container {
+      max-width: 550px;
+      width: 100%;
+      background: var(--card-bg);
+      padding: 2.5rem 2rem;
+      border-radius: 16px;
+      border: 2px solid #334155;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+    }
+
+    .icon {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      display: inline-block;
+      filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.3));
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.75rem;
+      font-style: italic;
+    }
+
+    .divider {
+      height: 2px;
+      width: 80px;
+      background: var(--gold);
+      margin: 0 auto 1.75rem auto;
+      border-radius: 2px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 480px) {
+      .links {
+        flex-direction: row;
+        justify-content: center;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      font-size: 0.95rem;
+    }
+
+    .btn-discord {
+      background-color: #5865F2;
+      color: #ffffff;
+    }
+
+    .btn-discord:hover {
+      background-color: #4752C4;
+      transform: translateY(-2px);
+    }
+
+    .btn-youtube {
+      background-color: #FF0000;
+      color: #ffffff;
+    }
+
+    .btn-youtube:hover {
+      background-color: #CC0000;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="icon">🏴‍☠️</div>
+    <h1>Under Construction</h1>
+    <p class="subtitle">We be chartin' new waters. Full reveal comin' soon!</p>
+    
+    <div class="divider"></div>
+
+    <div class="links">
+      <!-- Replace # with your actual Discord invite link -->
+      <a href="#" class="btn btn-discord" target="_blank" rel="noopener">
+        <span>Join the Discord</span>
+      </a>
+
+      <!-- Replace # with your actual YouTube channel link -->
+      <a href="#" class="btn btn-youtube" target="_blank" rel="noopener">
+        <span>Watch on YouTube</span>
+      </a>
+    </div>
+
+    <footer>
+      <p>⚓ Keep yer eyes on the horizon.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
